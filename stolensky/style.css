@@ -1,0 +1,106 @@
+:root {
+  --ink: #f4f3ff;
+  --muted: #b9b6d9;
+  --gold: #ffd64d;
+  --panel: rgba(255, 255, 255, 0.06);
+  --line: rgba(255, 255, 255, 0.14);
+}
+
+* { box-sizing: border-box; }
+
+html { background: #0e1030; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: "Avenir Next", Avenir, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  background:
+    radial-gradient(1.5px 1.5px at 12% 8%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 28% 22%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 47% 5%, #fff8d6 50%, transparent 51%),
+    radial-gradient(1px 1px at 66% 16%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 83% 9%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 92% 27%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 6% 34%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 38% 40%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 74% 45%, #fff 50%, transparent 51%),
+    linear-gradient(180deg, #0e1030 0%, #1d1b4a 55%, #2c245c 100%);
+  background-attachment: fixed;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 22px 32px;
+}
+
+a { color: var(--gold); }
+a:hover { text-decoration-thickness: 2px; }
+
+.hero { text-align: center; margin-bottom: 36px; }
+
+.hero img {
+  width: 112px;
+  height: 112px;
+  border-radius: 25px;
+  box-shadow: 0 0 40px rgba(255, 214, 77, 0.35);
+}
+
+h1 {
+  margin: 18px 0 4px;
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--gold);
+}
+
+.tagline { margin: 0; font-size: 1.15rem; font-weight: 600; }
+
+.blurb { color: var(--muted); margin: 14px auto 0; max-width: 520px; }
+
+h2 {
+  margin: 40px 0 12px;
+  font-size: 1.45rem;
+  font-weight: 800;
+}
+
+h3 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 700; }
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 22px;
+}
+
+.panel p { margin: 0 0 8px; }
+.panel p:last-child { margin-bottom: 0; }
+
+.email {
+  display: block;
+  font-size: clamp(1rem, 4.8vw, 1.2rem);
+  font-weight: 700;
+  overflow-wrap: anywhere; /* only splits the address if the screen is tiny */
+}
+
+.faq { display: grid; gap: 12px; }
+.faq .panel p { color: var(--muted); }
+
+.policy p, .policy li { color: var(--muted); }
+.policy strong { color: var(--ink); }
+.policy ul { padding-left: 22px; }
+.updated { color: var(--muted); text-align: center; margin: 0; }
+
+footer {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 8px 22px 48px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+footer a { margin: 0 8px; }
